@@ -5,7 +5,7 @@
 Trabajar de forma organizada con el equipo para cumplir con los objetivos establecidos de forma eficiente y aplicando los conocimientos adquiridos durante nuestra participación en las instancias brindadas.
 
 ## Participantes
-* 
+
 - **Cocconi Fabricio Andrés**
 - **Delosanto Adriel**
 - **Gibaut Carrizo Fabricio Agustín**
