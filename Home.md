@@ -1,5 +1,3 @@
-![](https://drive.google.com/file/d/1YTUaMe6AzUjA7joaltTqkJbU4N0NhhSo/view?usp=sharing)# Proyecto Integrador ARGBroker
-
 **Instituto Superior Politécnico Córdoba**
 
 ## Propósito del Proyecto
