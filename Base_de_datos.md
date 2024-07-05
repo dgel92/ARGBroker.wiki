@@ -1,159 +1,27 @@
-# Diseño de Base de Datos - ARGBroker Demo
+# Diseño de Base de Datos - ARGBroker
 
-**Instituto Superior Politécnico Córdoba**
+Basándose en los requerimientos funcionales del proyecto, se solicita realizar el diseño de
+la base de datos para la aplicación ARGBroker Demo.
+En esta etapa, se deberá:
 
-## Propósito del Proyecto
 
-Trabajar de forma organizada con el equipo para cumplir con los objetivos establecidos de forma eficiente y aplicando los conocimientos adquiridos durante nuestra participación en las instancias brindadas.
+### 1. Identificar las entidades principales del sistema.
 
-## Participantes
 
-- **Cocconi Fabricio Andrés**
-- **Delosanto Adriel**
-- **Gibaut Carrizo Fabricio Agustín**
-- **Carrizo Amparo**
-- **Gonzalez Lara Daniel Esteban**
-- **Gutierrez Francisco**
-- **Bustos Leonardo Martín**
+### 2. Definir los atributos para cada entidad, considerando los datos necesarios para cumplir con las funcionalidades especificadas.
 
-## Base de Datos
+### 3. Establecer las relaciones entre las entidades identificadas.
 
-### 1. Identificación de Entidades Principales
+### 4. Aplicar el proceso de normalización a las entidades y sus atributos para eliminar redundancias y dependencias funcionales. Se debe alcanzar la Tercera Forma Normal (3FN).
 
-- **Cliente**
-- **Cuenta**
-- **Transacción**
-- **Producto**
-- **Empleado**
+### 5. Crear el modelo relacional resultante de la normalización, representando las entidades como tablas con sus respectivos atributos y relaciones. Definir las claves primarias y foráneas necesarias para establecer las relaciones entre las tablas.
 
-### 2. Definición de Atributos
+### 6. Documentar el diseño de la base de datos, incluyendo una pequeña descripción de cada tabla. Y las aclaraciones que creas necesarias en cada una de ellas. Por ejemplo si se realizó una suposición de algo que no estaba en el enunciado y eso determinó que una relación es uno a muchos, cuando se podría haber interpretado por una ambigüedad que podía ser muchos a muchos, dejar asentada tal suposición.
 
-#### Cliente
-- ID_Cliente (PK)
-- Nombre
-- Apellido
-- Dirección
-- Teléfono
-- Email
+### Notas:
+En esta etapa, no es necesario desarrollar consultas SQL. El enfoque está en el diseño y estructura de la base de datos.
+Se recomienda utilizar una herramienta de modelado de bases de datos, como draw.io, para crear el diagrama del modelo relacional.
 
-#### Cuenta
-- ID_Cuenta (PK)
-- Tipo
-- Saldo
-- Fecha_Creación
-- ID_Cliente (FK)
-
-#### Transacción
-- ID_Transacción (PK)
-- Fecha
-- Monto
-- Tipo
-- ID_Cuenta_Origen (FK)
-- ID_Cuenta_Destino (FK)
-
-#### Producto
-- ID_Producto (PK)
-- Nombre
-- Descripción
-- Precio
-- Stock
-
-#### Empleado
-- ID_Empleado (PK)
-- Nombre
-- Apellido
-- Cargo
-- Salario
-- ID_Producto (FK)
-
-### 3. Relaciones entre Entidades
-
-- Un Cliente puede tener múltiples Cuentas (1 a N).
-- Una Cuenta puede tener múltiples Transacciones (1 a N).
-- Una Transacción puede involucrar múltiples Cuentas (N a N).
-- Un Producto puede estar gestionado por múltiples Empleados (1 a N).
-
-### 4. Normalización a 3FN
-
-- **Cliente**: Ya en 3FN, no hay redundancias ni dependencias funcionales.
-- **Cuenta**: Ya en 3FN, no hay redundancias ni dependencias funcionales.
-- **Transacción**: Ya en 3FN, no hay redundancias ni dependencias funcionales.
-- **Producto**: Ya en 3FN, no hay redundancias ni dependencias funcionales.
-- **Empleado**: Ya en 3FN, no hay redundancias ni dependencias funcionales.
-
-### 5. Modelo Relacional
-
-![Diagrama Relacional](ruta/a/tu/diagrama.png)
-
-#### Tablas
-
-**Cliente**
-- `ID_Cliente` (PK)
-- `Nombre`
-- `Apellido`
-- `Dirección`
-- `Teléfono`
-- `Email`
-
-**Cuenta**
-- `ID_Cuenta` (PK)
-- `Tipo`
-- `Saldo`
-- `Fecha_Creación`
-- `ID_Cliente` (FK)
-
-**Transacción**
-- `ID_Transacción` (PK)
-- `Fecha`
-- `Monto`
-- `Tipo`
-- `ID_Cuenta_Origen` (FK)
-- `ID_Cuenta_Destino` (FK)
-
-**Producto**
-- `ID_Producto` (PK)
-- `Nombre`
-- `Descripción`
-- `Precio`
-- `Stock`
-
-**Empleado**
-- `ID_Empleado` (PK)
-- `Nombre`
-- `Apellido`
-- `Cargo`
-- `Salario`
-- `ID_Producto` (FK)
-
-### 6. Documentación del Diseño de la Base de Datos
-
-#### Descripción de Tablas
-
-**Cliente**
-
-- **Descripción**: Contiene información personal de los clientes.
-- **Aclaraciones**: Se asume que cada cliente tiene una única dirección y un único teléfono.
-
-**Cuenta**
-
-- **Descripción**: Contiene información sobre las cuentas bancarias de los clientes.
-- **Aclaraciones**: Cada cuenta está asociada a un único cliente, pero un cliente puede tener múltiples cuentas.
-
-**Transacción**
-
-- **Descripción**: Registra todas las transacciones realizadas entre cuentas.
-- **Aclaraciones**: Se asume que una transacción puede involucrar una cuenta de origen y una cuenta de destino, permitiendo transferencias entre cuentas.
-
-**Producto**
-
-- **Descripción**: Contiene información sobre los productos gestionados por la empresa.
-- **Aclaraciones**: Se asume que un producto puede estar gestionado por múltiples empleados.
-
-**Empleado**
-
-- **Descripción**: Contiene información sobre los empleados y los productos que gestionan.
-- **Aclaraciones**: Cada empleado puede gestionar múltiples productos, pero un producto es gestionado por un único empleado.
-
----
-
-Instituto Superior Politécnico Córdoba - 2024
+### Entregable:
+Documento que contenga el modelo relacional resultante y la documentación del diseño de
+la base de datos. 
